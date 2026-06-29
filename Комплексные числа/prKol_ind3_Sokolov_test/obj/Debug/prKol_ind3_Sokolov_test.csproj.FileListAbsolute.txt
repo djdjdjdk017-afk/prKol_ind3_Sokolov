@@ -1,0 +1,48 @@
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.resources.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.resources.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov_test.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov_test.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov.exe.config
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.csproj.AssemblyReference.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.csproj.CoreCompileInputs.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\obj\Debug\prKol_in.90E6394B.Up2Date
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.dll
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.pdb
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.TestPlatform.AdapterUtilities.resources.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.TestPlatform.CoreUtilities.resources.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.resources.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.resources.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.ObjectModel.resources.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\ru\Microsoft.VisualStudio.TestPlatform.TestFramework.resources.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTest.TestAdapter.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.Interface.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.MSTestAdapter.PlatformServices.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.TestPlatform.AdapterUtilities.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov_test.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov_test.pdb
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov.exe
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov.pdb
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\prKol_ind3_Sokolov.exe.config
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.xml
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\bin\Debug\Microsoft.VisualStudio.TestPlatform.TestFramework.Extensions.xml
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.csproj.AssemblyReference.cache
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\obj\Debug\prKol_in.90E6394B.Up2Date
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.dll
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov_test\obj\Debug\prKol_ind3_Sokolov_test.pdb

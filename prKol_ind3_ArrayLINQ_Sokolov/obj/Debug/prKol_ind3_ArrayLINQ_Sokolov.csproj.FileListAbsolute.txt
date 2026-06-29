@@ -1,0 +1,11 @@
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\bin\Debug\prKol_ind3_ArrayLINQ_Sokolov.exe.config
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\bin\Debug\prKol_ind3_ArrayLINQ_Sokolov.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\bin\Debug\prKol_ind3_ArrayLINQ_Sokolov.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.csproj.AssemblyReference.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.Form1.resources
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.Properties.Resources.resources
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.csproj.GenerateResource.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.csproj.CoreCompileInputs.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_ArrayLINQ_Sokolov\obj\Debug\prKol_ind3_ArrayLINQ_Sokolov.exe.config

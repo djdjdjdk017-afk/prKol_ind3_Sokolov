@@ -1,0 +1,22 @@
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\bin\Debug\prKol_ind3_Sokolov.exe.config
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\bin\Debug\prKol_ind3_Sokolov.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\bin\Debug\prKol_ind3_Sokolov.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.csproj.AssemblyReference.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.Form1.resources
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.Properties.Resources.resources
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.csproj.GenerateResource.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.csproj.CoreCompileInputs.cache
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.exe
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.pdb
+E:\Мирошниченко\Соколов Иван ПР-21 (2-й семестр)\алгоритмизация\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.exe.config
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\bin\Debug\prKol_ind3_Sokolov.exe.config
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\bin\Debug\prKol_ind3_Sokolov.exe
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\bin\Debug\prKol_ind3_Sokolov.pdb
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.csproj.AssemblyReference.cache
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.exe.config
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.Form1.resources
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.Properties.Resources.resources
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.csproj.GenerateResource.cache
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.exe
+C:\Users\Ivan\Desktop\prKol_ind3_Sokolov-main\Комплексные числа\prKol_ind3_Sokolov\obj\Debug\prKol_ind3_Sokolov.pdb
